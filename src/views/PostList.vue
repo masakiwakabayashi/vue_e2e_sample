@@ -1,5 +1,6 @@
 <script setup>
 import { ref } from 'vue';
+import { RouterLink } from 'vue-router';
 
 // 仮の投稿データ。実際の実装では Supabase から取得する
 const posts = ref([
@@ -32,10 +33,18 @@ const posts = ref([
 <template>
   <div class="bg-blue-50 min-h-screen p-6">
     <div class="max-w-3xl mx-auto space-y-6">
-      <div>
-        <p class="text-sm uppercase tracking-wide text-blue-600 font-semibold">Posts</p>
-        <h1 class="text-3xl font-bold text-gray-900 mt-1">投稿一覧</h1>
-        <p class="text-gray-600 mt-2">実データ接続前のサンプルです。レイアウトの確認にご利用ください。</p>
+      <div class="flex flex-wrap items-start justify-between gap-4">
+        <div>
+          <p class="text-sm uppercase tracking-wide text-blue-600 font-semibold">Posts</p>
+          <h1 class="text-3xl font-bold text-gray-900 mt-1">投稿一覧</h1>
+          <p class="text-gray-600 mt-2">実データ接続前のサンプルです。レイアウトの確認にご利用ください。</p>
+        </div>
+        <RouterLink
+          to="/posts/create"
+          class="inline-flex items-center rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white shadow hover:bg-blue-700"
+        >
+          投稿を作成
+        </RouterLink>
       </div>
 
       <div class="space-y-4">
@@ -50,6 +59,14 @@ const posts = ref([
           </div>
           <h2 class="mt-2 text-xl font-semibold text-gray-900">{{ post.title }}</h2>
           <p class="mt-1 text-gray-600">{{ post.excerpt }}</p>
+          <div class="mt-4 text-right">
+            <RouterLink
+              :to="{ name: 'post-edit', params: { id: post.id } }"
+              class="text-sm font-semibold text-blue-600 hover:text-blue-700"
+            >
+              投稿を編集
+            </RouterLink>
+          </div>
         </div>
       </div>
     </div>
