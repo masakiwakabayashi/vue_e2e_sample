@@ -1,9 +1,6 @@
--- npx supabase db resetを実行したときに、このシーダーも実行される
 
 -- ユーザーデータの作成
--- この書き方でSupabaseにユーザーデータを入れられる
 WITH credentials(id, mail, pass) AS (
-  -- 5人のユーザーのUUID、メールアドレス、パスワードをここに記載します。
   SELECT * FROM (VALUES 
     ('123e4567-e89b-12d3-a456-426614174000', 'user1@example.com', 'password1'),
     ('123e4567-e89b-12d3-a456-426614174001', 'user2@example.com', 'password2'),
