@@ -18,20 +18,20 @@ const router = createRouter({
     // 投稿一覧
     {
       path: '/posts',
-      name: 'login',
-      component: () => import('../views/Login.vue'),
+      name: 'post-list',
+      component: () => import('../views/PostList.vue'),
     },
     // 投稿作成
     {
       path: '/posts/create',
-      name: 'login',
-      component: () => import('../views/Login.vue'),
+      name: 'post-create',
+      component: () => import('../views/PostCreate.vue'),
     },
     // 投稿編集
     {
-      path: '/login',
-      name: 'login',
-      component: () => import('../views/Login.vue'),
+      path: '/posts/edit/:id',
+      name: 'post-edit',
+      component: () => import('../views/PostEdit.vue'),
     },
   ],
 });
