@@ -13,22 +13,10 @@ import { RouterLink, RouterView } from 'vue-router'
           <RouterLink
             to="/"
           >
-            Book Land
+            Sample
           </RouterLink>
         </div>
         <div class="space-x-4 mr-4">
-          <RouterLink
-            to="/search/books"
-            class="text-lg hover:text-blue-200 transition-colors duration-200"
-          >
-            Search
-          </RouterLink>
-          <!-- <RouterLink
-            to="/ranking/user"
-            class="text-lg hover:text-blue-200 transition-colors duration-200"
-          >
-            Ranking
-          </RouterLink> -->
           <RouterLink
             to="/"
             class="text-lg hover:text-blue-200 transition-colors duration-200"

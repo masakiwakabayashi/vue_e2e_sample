@@ -11,40 +11,10 @@ const router = createRouter({
       component: Home,
     },
     {
-      path: '/',
-      name: 'mypage',
-      component: () => import('../views/MyPage.vue'),
-    },
-    {
       path: '/login',
       name: 'login',
       component: () => import('../views/Login.vue'),
-    },
-    {
-      path: '/post/create',
-      name: 'post_create',
-      component: () => import('../views/PostCreate.vue'),
-    },
-    {
-      path: '/ranking/user',
-      name: 'user_ranking',
-      component: () => import('../views/UserRanking.vue'),
-    },
-    {
-      path: '/ranking/book',
-      name: 'book_ranking',
-      component: () => import('../views/BookRanking.vue'),
-    },
-    {
-      path: '/search/books',
-      name: 'search_books',
-      component: () => import('../views/SearchBooks.vue'),
-    },
-    {
-      path: '/book/:id',
-      name: 'book',
-      component: () => import('../views/Book.vue'),
-    },
+    }
   ],
 });
 

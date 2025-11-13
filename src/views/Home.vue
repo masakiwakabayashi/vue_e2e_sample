@@ -4,7 +4,6 @@ import { onMounted, ref } from 'vue';
 
 const imageUrl = ref(null);
 
-// TODO: これはあとで別ファイルに移す
 const getPublicUrl = (bucket, path) => {
   const { data } = supabase.storage.from(bucket).getPublicUrl(path)
   return data.publicUrl
@@ -25,11 +24,6 @@ onMounted(() => {
       <div class="bg-white shadow-md rounded-2xl p-6 mb-6">
         <h1 class="text-blue-600 text-3xl font-bold">タイムライン</h1>
       </div>
-
-      <!-- 画像の表示テスト -->
-      <div class="mb-6">
-        <img v-if="imageUrl" :src="imageUrl" alt="My test Image" />
-      </div>
       <!-- Post Input Section -->
       <div class="bg-white shadow-md rounded-2xl p-4 mb-6">
         <router-link
@@ -39,7 +33,6 @@ onMounted(() => {
           投稿する
         </router-link>
       </div>
-
     </div>
   </div>
 </template>

@@ -2,8 +2,6 @@
 import { supabase } from '@/lib/supabaseClient';
 import { onMounted, ref } from 'vue';
 
-// https://www.googleapis.com/books/v1/volumes?q=intitle:吾輩は猫である
-
 const searchQuery = ref('')
 
 
@@ -17,7 +15,7 @@ const searchQuery = ref('')
 
 
 
-      <!-- タイトルを入力して、そこから本のデータを引っ張ってきて、感想と一緒に投稿する -->
+
 
 
 
