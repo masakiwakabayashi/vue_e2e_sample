@@ -2,7 +2,6 @@
 import { supabase } from '@/lib/supabaseClient';
 import { onMounted, ref } from 'vue';
 
-const searchQuery = ref('')
 
 
 

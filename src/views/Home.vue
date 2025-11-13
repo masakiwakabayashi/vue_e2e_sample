@@ -20,19 +20,15 @@ onMounted(() => {
 <template>
   <div class="bg-blue-50 min-h-screen p-6">
     <div class="max-w-2xl mx-auto">
-      <!-- Header -->
-      <div class="bg-white shadow-md rounded-2xl p-6 mb-6">
-        <h1 class="text-blue-600 text-3xl font-bold">タイムライン</h1>
-      </div>
-      <!-- Post Input Section -->
-      <div class="bg-white shadow-md rounded-2xl p-4 mb-6">
-        <router-link
-          to="/post/create"
-          class="block w-full bg-blue-600 text-white py-3 rounded-lg text-center hover:bg-blue-700 transition"
-        >
-          投稿する
-        </router-link>
-      </div>
+
+      <!-- ・投稿の作成ページへのリンク -->
+      <!-- ・投稿の一覧を表示(src/components/PostList.vueを使う) -->
+
+
+
+
+
+
     </div>
   </div>
 </template>

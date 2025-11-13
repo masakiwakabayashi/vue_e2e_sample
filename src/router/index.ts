@@ -14,7 +14,25 @@ const router = createRouter({
       path: '/login',
       name: 'login',
       component: () => import('../views/Login.vue'),
-    }
+    },
+    // 投稿一覧
+    {
+      path: '/posts',
+      name: 'login',
+      component: () => import('../views/Login.vue'),
+    },
+    // 投稿作成
+    {
+      path: '/posts/create',
+      name: 'login',
+      component: () => import('../views/Login.vue'),
+    },
+    // 投稿編集
+    {
+      path: '/login',
+      name: 'login',
+      component: () => import('../views/Login.vue'),
+    },
   ],
 });
 
