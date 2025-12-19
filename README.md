@@ -8,11 +8,18 @@ yarn install
 yarn run dev
 ```
 
-## Test
+## Unit Test
 
 ```sh
 yarn run test:unit
 ```
+
+
+## E2E Test
+```sh
+yarn playwright test
+```
+
 
 ## Supabase
 
